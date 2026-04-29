@@ -1,10 +1,12 @@
 
 from inspect import signature
-from tinybot.webapi import *
-from tinybot.runner import run
+from .webapi import JsonRequestAPI, RequestException, DynamicDictObject, NoSuchElementException
+from .runner import run
 import tinybot.logger as tlogger
 
-__all__ = ('Bot', 'run', 'TelegramAPI')
+from ._version import __version__
+
+__all__ = ('Bot', 'run', 'TelegramAPI', '__version__')
 
 logger = tlogger.get('tinybot')
 
